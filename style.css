@@ -2349,11 +2349,11 @@ font-size: 35px;
     }
 
     .service {
-        padding: 20px 0;
+        padding: 40px 30px;
     }
 
     .service-title {
-        gap: 15px;
+        gap: 35px;
     }
 
     .service-title i {
@@ -2399,11 +2399,27 @@ font-size: 35px;
 
     /* ================= PROJECTS ================= */
     .projects {
+
+        height: 350px;
         width: 90%;
-        margin: 15px auto 35px;
+        /* margin: 15px auto 35px; */
         padding: 38px 18px;
         border-radius: 22px;
     }
+
+.projectsText{
+display: flex;
+flex-direction: column;
+text-align: center;
+padding-top: 50px;
+
+
+height: 70%;
+/* background-color: bisque; */
+
+gap: 10px;
+}
+
 
     .projects-intro {
         font-size: clamp(15px, 3vw, 22px);
