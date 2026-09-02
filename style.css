@@ -200,6 +200,9 @@ transform: scale(1.07);
     color:#9d4edd;
     letter-spacing:3px;
     margin-bottom:20px;
+
+
+    background-color: blue;
 }
 
 
@@ -211,7 +214,7 @@ transform: scale(1.07);
   /* font-optical-sizing: auto; */
   /* font-family: "Open Sans", sans-serif; */
 
-    margin: -10px;
+    /* margin: -10px; */
     /* font-size:clamp(55px,15vw,120px); */
     /* line-height:2; */
     text-transform:capitalize;
@@ -233,7 +236,7 @@ transform: scale(1.07);
 
 /* font-family: 'Outfit', sans-serif; */
   font-weight: 600;
-  font-size: 70px;
+  font-size: 66px;
 
 
 letter-spacing: 3.5px;
@@ -258,6 +261,13 @@ letter-spacing: 3.5px;
 transform: translateY(15px);
 
 font-style: italic;
+
+
+/* background-color: chocolate; */
+
+
+/* text-align: center; */
+
 }
 
 .port{
@@ -391,7 +401,7 @@ letter-spacing: 2.5px;
 /* background-color: blanchedalmond; */
 /* font-size: 65px; */
 
-width: 600px;
+/* width: 800px; */
 
 transform: translateY(35px);
 
@@ -415,6 +425,11 @@ transform: translateY(35px);
 
 
     transform: translateY(40px);
+
+
+    /* background-color: cadetblue; */
+text-align: center;
+width: 70%;
 
 }
 
@@ -747,7 +762,7 @@ detailssssssssssssssssssssssssssssssssssssssssssssss
 }
 
 .details{
-    width:70%;
+    width:85%;
     max-width:1300px;
     margin:1px auto;
     display:grid;
@@ -759,6 +774,9 @@ detailssssssssssssssssssssssssssssssssssssssssssssss
 
 
     font-family: 'Sora', sans-serif;
+
+
+    /* background-color: chocolate; */
 }
 
 
@@ -773,7 +791,7 @@ color: #00E5D8;
 
 
 .leftDetail{
-    width:90%;
+    width:100%;
 
 opacity: 0;
 transform: translateY(-200px);
@@ -782,7 +800,7 @@ transform: translateY(-200px);
 
         font-family: 'Poppins', 'Cairo', sans-serif;
 
-
+/* background-color: blue; */
 }
 
 
@@ -790,7 +808,7 @@ transform: translateY(-200px);
 .rightDetail p{
     margin-top:50px;
     color:rgb(219, 218, 233);
-    width:80%;
+    width:90%;
     font-size:21px;
     line-height:1.5;
     letter-spacing:.5px;
@@ -801,6 +819,9 @@ transform: translateY(-200px);
     transition:1s ease 0.6s;
 
     opacity: 0;
+
+
+    /* background-color: #b968e8; */
 }
 
 
@@ -853,7 +874,7 @@ transform: translateX(0px);
     display:flex;
     align-items:center;
     justify-content:center;
-    width:180px;
+    width:230px;
     height:55px;
     border-radius:30px;
     background:linear-gradient(90deg,#48cae4,#52b788);
@@ -863,9 +884,16 @@ transform: translateX(0px);
     text-decoration:none;
     cursor:pointer;
 
-    transform:translateX(200px);
+    transform:translateY(200px);
+
+/* margin-left: 400px; */
+
     opacity:0;
     transition:1s ease .9s;
+
+
+/* background-color: darkgray ; */
+
 }
 
 .rightDetail a.show{
@@ -1158,6 +1186,9 @@ transform: translateX(0px);
 
 
     transform: translateY(0px);
+
+    text-align: center;
+    gap: 10px;
 }
 
 
@@ -1457,7 +1488,7 @@ transform: translateX(0px);
     width:90%;
     max-width:900px;
 
-    margin:10px auto 120px;
+    margin:100px auto 120px;
 
 
     padding:60px 40px;
@@ -1467,15 +1498,12 @@ transform: translateX(0px);
     border-radius:30px;
 
     background:rgba(255,255,255,0.04);
+     /* 0 25px rgba(29, 75, 149, 0.2), */
 
-    border:1px solid rgba(15, 75, 139, 0.35);
 
-    backdrop-filter:blur(12px);
+    /* inset 0 0 25px rgba(16, 90, 147, 0.08); */
 
-    box-shadow:
-    0 0 25px rgba(29, 75, 149, 0.2),
-    inset 0 0 25px rgba(16, 90, 147, 0.08);
-
+    /* transform: translateY(40000px); */
 
 }
 
@@ -1712,17 +1740,44 @@ transform: translateY(100px);
 
     text-align: center;
     color: white;
+
+
+    gap: 25px;
 }
 
 .contact h2 {
-    font-size: 50px;
-    margin: 0 0 30px;
-
+    font-size: 20px;
+    /* margin: 0 0 30px; */
+text-align: left;
 
 
        font-family: 'Poppins', 'Cairo', sans-serif;
 
+color: #c8f6f4;
+
 }
+
+.contact span{
+
+    font-size: 20px;
+    /* margin: 0 0 30px; */
+
+
+
+       font-family: 'Poppins', 'Cairo', sans-serif;
+       color: azure;
+
+}
+.contactBio{
+/* background-color: cadetblue; */
+display: flex;
+flex-direction: column;
+gap: 10px;
+
+
+}
+
+
 
 .icons {
     display: flex;
@@ -2156,8 +2211,22 @@ font-size: 35px;
     }
 
     .job {
-        font-size: clamp(28px, 6vw, 60px);
+        font-size: clamp(20px, 4vw, 40px);
+        width: 85%;
     }
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     /* ================= IMAGES ================= */
     .image-side {
@@ -2202,11 +2271,11 @@ font-size: 35px;
     }
 
     .leftDetail {
-        width: min(90%, 600px);
+        width: min(95%, 700px);
         margin: auto;
         display: flex;
         text-align: center;
-        font-size: clamp(25px, 5vw, 38px);
+        font-size: clamp(20px, 4vw, 34px);
     }
 
     .leftDetail p {
@@ -2228,7 +2297,7 @@ font-size: 35px;
     }
 
     .rightDetail a {
-        width: min(80%, 330px);
+        width: min(80%, 370px);
         height: 70px;
         margin: auto;
         align-self: center;
@@ -2247,7 +2316,7 @@ font-size: 35px;
 
     .info-card {
         width: min(100%, 500px);
-        height: 450px;
+        height: 500px;
         margin: auto;
     }
 
@@ -2296,6 +2365,32 @@ font-size: 35px;
     .contactText p {
         font-size: clamp(13px, 3vw, 20px);
     }
+
+
+
+
+.contactBio{
+
+text-align: center !important;
+    /* background-color: brown; */
+
+}
+
+    .contact span{
+
+
+/* background-color: #9d4edd; */
+font-size: 40px;
+    }
+
+.contact h2{
+
+/* background-color: #00aaff; */
+font-size: 40px !important;
+text-align: center;
+
+
+}
 
     /* EXPERIENCE */
     .experienceContent {
